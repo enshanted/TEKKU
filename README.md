@@ -64,10 +64,18 @@ This project was developed collaboratively by our Computer Programming 1 group.
 - [RoswellDab](https://github.com/RoswellDab)
 - [russelvillegas](https://github.com/russelvillegas)
 
+## 05. How to download and run TEKKU
+
+1. Open the repository’s **Releases** page.
+2. Select the latest release.
+3. Under **Assets**, download the `Tekku-Windows.zip` file. Don’t download the source code ZIP.
+4. After it finishes downloading, right-click the ZIP and choose **Extract All**.
+5. Open the extracted `Tekku-Windows` folder.
+6. Double-click **Run Tekku.bat** to launch the game.
+
+Keep the `assets` folder and the `build` folder together inside `Tekku-Windows`; the game needs them to load its images, animations, font, and sounds.
+
+If Windows shows an error saying a DLL is missing, send the error message to the project team so they can update the release package.
+
 ---
 
-<div align="center">
-
-*Small moments of care make a happy little buddy.*
-
-</div>
