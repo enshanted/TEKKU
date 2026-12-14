@@ -28,9 +28,11 @@ TEKKU is a virtual pet game created as a **collaborative final project for Compu
 
 Feed your pet, let them sleep, give them a bath, or play together. Each action affects your pet’s status, so remember to check in and keep your buddy happy.
 
-## 02. Play TEKKU online
+## 02. Original C++ screen recording
 
-[Play TEKKU in your browser](https://tekku-virtualpet.netlify.app)
+Watch the original desktop version of TEKKU:
+
+[![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/https://youtu.be/5qe6iDqYfrg/hqdefault.jpg)](https://youtu.be/5qe6iDqYfrg)
 
 The browser version makes TEKKU easier to share and present. Open the link in a browser to play without installing the desktop game.
 
@@ -65,13 +67,10 @@ Saved pets are stored in the browser on the device being used. They do not autom
 | Netlify | Browser version hosting |
 | GitHub | Version control and collaboration |
 
-## 06. Original C++ screen recording
+## 06. Play TEKKU online
 
-Watch the original desktop version of TEKKU:
+[Play TEKKU in your browser](https://tekku-virtualpet.netlify.app)
 
-[![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/5qe6iDqYfrg)
-
-Replace `VIDEO_ID` in both parts of the link with the ID from your Unlisted YouTube video URL.
 
 ## 07. Project team
 
