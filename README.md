@@ -34,8 +34,6 @@ Watch the original desktop version of TEKKU:
 
 [![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/5qe6iDqYfrg/hqdefault.jpg)](https://youtu.be/5qe6iDqYfrg)
 
-The browser version makes TEKKU easier to share and present. Open the link in a browser to play without installing the desktop game.
-
 ## 03. Features
 
 - Choose between a cat and a dog
@@ -71,8 +69,23 @@ Saved pets are stored in the browser on the device being used. They do not autom
 
 [Play TEKKU in your browser](https://tekku-virtualpet.netlify.app)
 
+The browser version makes TEKKU easier to share and present. Open the link in a browser to play without installing the desktop game.
 
-## 07. Project team
+
+## 07. How to download and run the Windows version
+
+1. Open the repository’s **Releases** page.
+2. Select the latest release.
+3. Under **Assets**, download `Tekku-Windows.zip`. Don’t download the source code ZIP.
+4. After it finishes downloading, right-click the ZIP and choose **Extract All**.
+5. Open the extracted `Tekku-Windows` folder.
+6. Double-click **Run Tekku.bat** to launch the game.
+
+Keep the `assets` folder and the `build` folder together inside `Tekku-Windows`; the game needs them to load its images, animations, font, and sounds.
+
+If Windows reports that a DLL is missing, contact the project team so they can update the release package.
+
+## 08. Project team
 
 This project was developed collaboratively by our Computer Programming 1 group.
 
@@ -92,19 +105,6 @@ This project was developed collaboratively by our Computer Programming 1 group.
 - [gabrielleayson](https://github.com/gabrielleayson)
 - [RoswellDab](https://github.com/RoswellDab)
 - [russelvillegas](https://github.com/russelvillegas)
-
-## 08. How to download and run the Windows version
-
-1. Open the repository’s **Releases** page.
-2. Select the latest release.
-3. Under **Assets**, download `Tekku-Windows.zip`. Don’t download the source code ZIP.
-4. After it finishes downloading, right-click the ZIP and choose **Extract All**.
-5. Open the extracted `Tekku-Windows` folder.
-6. Double-click **Run Tekku.bat** to launch the game.
-
-Keep the `assets` folder and the `build` folder together inside `Tekku-Windows`; the game needs them to load its images, animations, font, and sounds.
-
-If Windows reports that a DLL is missing, contact the project team so they can update the release package.
 
 ---
 
