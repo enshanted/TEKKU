@@ -69,7 +69,7 @@ Saved pets are stored in the browser on the device being used. They do not autom
 
 Watch the original desktop version of TEKKU:
 
-[![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/5qe6iDqYfrg)
 
 Replace `VIDEO_ID` in both parts of the link with the ID from your Unlisted YouTube video URL.
 
