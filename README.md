@@ -24,7 +24,7 @@ activities.
 
 ## 01. About TEKKU
 
-TEKKU is a virtual pet game created as a **collaborative final project for Computer Programming 1**. Players can choose a cat or dog, give their pet a name, and look after its nourishment, energy, fun, and cleanliness.
+TEKKU is a virtual pet game created as a **collaborative final project for our Computer Programming 1**. Players can choose a cat or dog, give their pet a name, and look after its nourishment, energy, fun, and cleanliness.
 
 Feed your pet, let them sleep, give them a bath, or play together. Each action affects your pet’s status, so remember to check in and keep your buddy happy.
 
@@ -32,7 +32,7 @@ Feed your pet, let them sleep, give them a bath, or play together. Each action a
 
 Watch the original desktop version of TEKKU:
 
-[![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/https://youtu.be/5qe6iDqYfrg/hqdefault.jpg)](https://youtu.be/5qe6iDqYfrg)
+[![Watch the original C++ version of TEKKU](https://img.youtube.com/vi/5qe6iDqYfrg/hqdefault.jpg)](https://youtu.be/5qe6iDqYfrg)
 
 The browser version makes TEKKU easier to share and present. Open the link in a browser to play without installing the desktop game.
 
