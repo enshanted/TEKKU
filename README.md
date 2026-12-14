@@ -58,7 +58,7 @@ This project was developed collaboratively by our Computer Programming 1 group.
 - [Jaeonrahrety](https://github.com/Jaeonrahrety)
 - [horuiisxz](https://github.com/horuiisxz)
 
-### Front end
+### GUI Layout & Graphics/Animation
 
 - [gabrielleayson](https://github.com/gabrielleayson)
 - [RoswellDab](https://github.com/RoswellDab)
